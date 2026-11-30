@@ -1,14 +1,28 @@
 {
- "version": "2026-11-23c",
+ "version": "2026-11-30",
  "sections": {
   "articles": {
-   "tag": "64 篇",
+   "tag": "67 篇",
    "groups": [
     {
      "head": "尹晨公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "24 篇",
+     "count": "26 篇",
      "items": [
+      {
+       "title": "黑牛对话尹晨：IP、电商，创业与未来",
+       "url": "https://mp.weixin.qq.com/s/aUUT3NFYzgDG-uGw9xMeRg",
+       "tag": "尹晨 · 公众号",
+       "date": "11.30",
+       "isNew": true
+      },
+      {
+       "title": "做电商，别再让你的垃圾编导出来丢人现眼",
+       "url": "https://mp.weixin.qq.com/s/XL-jiNiDLVDj9HnjmGChmg",
+       "tag": "尹晨 · 公众号",
+       "date": "11.26",
+       "isNew": true
+      },
       {
        "title": "当明星，来电商行业“吃烂饭”！",
        "url": "https://mp.weixin.qq.com/s/h0mrBg7ka2gYhbBNCeCXTw",
@@ -170,8 +184,15 @@
     {
      "head": "杜老板公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "26 篇",
+     "count": "27 篇",
      "items": [
+      {
+       "title": "全网最细实测：豆包自带电脑的AI助手“小豆”。能帮你干活，抖音生态无敌，还能帮你打电话（附申请方式、skill和避坑指南）",
+       "url": "https://mp.weixin.qq.com/s/NE_59Zr6V9BHv2pb-MLtuQ",
+       "tag": "杜老板 · 公众号",
+       "date": "11.25",
+       "isNew": true
+      },
       {
        "title": "豆包、字节，你究竟要干嘛？？",
        "url": "https://mp.weixin.qq.com/s/aIeDpblod5J_pNec87YsEQ",
@@ -1212,13 +1233,21 @@
    ]
   },
   "live": {
-   "tag": "18 场",
+   "tag": "19 场",
    "groups": [
     {
      "head": "尹晨主讲",
      "type": "list",
-     "count": "5 场",
+     "count": "6 场",
      "items": [
+      {
+       "title": "尹晨：爆款AI素材案例拆解指南",
+       "url": "https://pan.baidu.com/s/1S4JGbZCxiufPv2p9C-2Obg?pwd=2w5q",
+       "code": "2w5q",
+       "tag": "百度网盘",
+       "src": "百度网盘",
+       "isNew": true
+      },
       {
        "title": "尹晨：全网最好用的Grokbot实操指南",
        "url": "https://pan.baidu.com/s/1r8I4T5of5BrWlU2rBv7JSg?pwd=tyhd",
