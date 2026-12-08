@@ -1,8 +1,8 @@
 {
- "version": "2026-11-30",
+ "version": "2026-12-08",
  "sections": {
   "articles": {
-   "tag": "67 篇",
+   "tag": "68 篇",
    "groups": [
     {
      "head": "尹晨公众号AI+电商干货文章集锦",
@@ -359,8 +359,15 @@
     {
      "head": "大师兄公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "14 篇",
+     "count": "15 篇",
      "items": [
+      {
+       "title": "抖音CLI上线半天砍九成功能，实测看傻了。。。",
+       "url": "https://mp.weixin.qq.com/s/ODZRLyukQZiMwUcBST7vnQ",
+       "tag": "大师兄 · 公众号",
+       "date": "12.07",
+       "isNew": true
+      },
       {
        "title": "四年，四幕，每幕都有人赚到钱",
        "url": "https://mp.weixin.qq.com/s/m_b8u1nSCwfv28JBzzf3FA",
@@ -1233,13 +1240,21 @@
    ]
   },
   "live": {
-   "tag": "19 场",
+   "tag": "20 场",
    "groups": [
     {
      "head": "尹晨主讲",
      "type": "list",
-     "count": "6 场",
+     "count": "7 场",
      "items": [
+      {
+       "title": "尹晨：AI爆款开头案例大集锦",
+       "url": "https://pan.baidu.com/s/1EagnHExGOV2BTl1Wotwnfg?pwd=uakq",
+       "code": "uakq",
+       "tag": "百度网盘",
+       "src": "百度网盘",
+       "isNew": true
+      },
       {
        "title": "尹晨：爆款AI素材案例拆解指南",
        "url": "https://pan.baidu.com/s/1S4JGbZCxiufPv2p9C-2Obg?pwd=2w5q",
