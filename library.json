@@ -1,14 +1,21 @@
 {
- "version": "2026-12-08",
+ "version": "2026-12-18.2",
  "sections": {
   "articles": {
-   "tag": "68 篇",
+   "tag": "74 篇",
    "groups": [
     {
      "head": "尹晨公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "26 篇",
+     "count": "27 篇",
      "items": [
+      {
+       "title": "AI短剧带货，杀疯了！难道，你也疯了吗？",
+       "url": "https://mp.weixin.qq.com/s/IVHhjWSFgbaZxw2gNU6QGQ",
+       "tag": "尹晨 · 公众号",
+       "date": "12.10",
+       "isNew": true
+      },
       {
        "title": "黑牛对话尹晨：IP、电商，创业与未来",
        "url": "https://mp.weixin.qq.com/s/aUUT3NFYzgDG-uGw9xMeRg",
@@ -184,8 +191,29 @@
     {
      "head": "杜老板公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "27 篇",
+     "count": "30 篇",
      "items": [
+      {
+       "title": "屠榜第一！Seedance又被打爆了？实测免费用的Muse video2，答案出乎意料。附注册方法和破解等待区方法。",
+       "url": "https://mp.weixin.qq.com/s/DmwOZnpv8zuw-Oevy2JiVQ",
+       "tag": "杜老板 · 公众号",
+       "date": "12.17",
+       "isNew": true
+      },
+      {
+       "title": "Seedance2.6，发布即字节的失败。",
+       "url": "https://mp.weixin.qq.com/s/6dB06kHRcaIvIu7VMDZq6A",
+       "tag": "杜老板 · 公众号",
+       "date": "12.16",
+       "isNew": true
+      },
+      {
+       "title": "全网都是happywan的通稿，不如这里看和seedance2.5的实测对比（附提示词skill）",
+       "url": "https://mp.weixin.qq.com/s/J8-A2jLySMSUk6SA3eFoZQ",
+       "tag": "杜老板 · 公众号",
+       "date": "12.08",
+       "isNew": true
+      },
       {
        "title": "全网最细实测：豆包自带电脑的AI助手“小豆”。能帮你干活，抖音生态无敌，还能帮你打电话（附申请方式、skill和避坑指南）",
        "url": "https://mp.weixin.qq.com/s/NE_59Zr6V9BHv2pb-MLtuQ",
@@ -359,8 +387,22 @@
     {
      "head": "大师兄公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "15 篇",
+     "count": "17 篇",
      "items": [
+      {
+       "title": "不是，xQc对着AI狂吼两分钟，怎么还让土豆姐整了套狂暴提示词？",
+       "url": "https://mp.weixin.qq.com/s/2VSxV0BXmKFWL4aT9pXgKw",
+       "tag": "大师兄 · 公众号",
+       "date": "12.16",
+       "isNew": true
+      },
+      {
+       "title": "免费：一分钟教你把 Gemini AI Pro 的额度翻 2倍",
+       "url": "https://mp.weixin.qq.com/s/hfzCONeB-85RAXW8afV71w",
+       "tag": "大师兄 · 公众号",
+       "date": "12.12",
+       "isNew": true
+      },
       {
        "title": "抖音CLI上线半天砍九成功能，实测看傻了。。。",
        "url": "https://mp.weixin.qq.com/s/ODZRLyukQZiMwUcBST7vnQ",
@@ -1240,13 +1282,21 @@
    ]
   },
   "live": {
-   "tag": "20 场",
+   "tag": "21 场",
    "groups": [
     {
      "head": "尹晨主讲",
      "type": "list",
-     "count": "7 场",
+     "count": "8 场",
      "items": [
+      {
+       "title": "尹晨：那些播放破1000万素材的秘密",
+       "url": "https://pan.baidu.com/s/1DmHN5qaWM3T5vdoG2hSc2A?pwd=hbsp",
+       "code": "hbsp",
+       "tag": "百度网盘",
+       "src": "百度网盘",
+       "isNew": true
+      },
       {
        "title": "尹晨：AI爆款开头案例大集锦",
        "url": "https://pan.baidu.com/s/1EagnHExGOV2BTl1Wotwnfg?pwd=uakq",
