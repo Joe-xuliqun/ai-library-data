@@ -1,14 +1,21 @@
 {
- "version": "2026-12-21",
+ "version": "2026-12-22",
  "sections": {
   "articles": {
-   "tag": "74 篇",
+   "tag": "76 篇",
    "groups": [
     {
      "head": "尹晨公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "27 篇",
+     "count": "28 篇",
      "items": [
+      {
+       "title": "AI 时代，张朝阳们去哪里了？",
+       "url": "https://mp.weixin.qq.com/s/LTo3o3Y9tNpnSElliLJQvQ",
+       "tag": "尹晨 · 公众号",
+       "date": "12.22",
+       "isNew": true
+      },
       {
        "title": "AI短剧带货，杀疯了！难道，你也疯了吗？",
        "url": "https://mp.weixin.qq.com/s/IVHhjWSFgbaZxw2gNU6QGQ",
@@ -387,8 +394,15 @@
     {
      "head": "大师兄公众号AI+电商干货文章集锦",
      "type": "list",
-     "count": "17 篇",
+     "count": "18 篇",
      "items": [
+      {
+       "title": "同样20刀，6.3 Astra和Gemini 4脾气差太远。。。",
+       "url": "https://mp.weixin.qq.com/s/EVCl7VmbKACD1z-QxgcDMQ",
+       "tag": "大师兄 · 公众号",
+       "date": "12.22",
+       "isNew": true
+      },
       {
        "title": "不是，xQc对着AI狂吼两分钟，怎么还让土豆姐整了套狂暴提示词？",
        "url": "https://mp.weixin.qq.com/s/2VSxV0BXmKFWL4aT9pXgKw",
@@ -1282,7 +1296,7 @@
    ]
   },
   "live": {
-   "tag": "21 场",
+   "tag": "22 场",
    "groups": [
     {
      "head": "尹晨主讲",
@@ -1354,8 +1368,16 @@
     {
      "head": "嘉宾专场",
      "type": "list",
-     "count": "13 场",
+     "count": "14 场",
      "items": [
+      {
+       "title": "嘉宾杜老板：Happywan与Seendance实战大比拼",
+       "url": "https://pan.baidu.com/s/1fTvSJNzoD2h1fk-ueHolew?pwd=9rap",
+       "code": "9rap",
+       "tag": "百度网盘",
+       "src": "百度网盘",
+       "isNew": true
+      },
       {
        "title": "嘉宾杜金：深度视频，Seedance复刻爆款的新解法",
        "url": "https://pan.baidu.com/s/14pGNvX6u_EI537EScENKMg?pwd=5rgx",
