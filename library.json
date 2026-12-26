@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22",
+ "version": "2026-12-26",
  "sections": {
   "articles": {
    "tag": "76 篇",
@@ -1296,7 +1296,7 @@
    ]
   },
   "live": {
-   "tag": "22 场",
+   "tag": "23 场",
    "groups": [
     {
      "head": "尹晨主讲",
@@ -1368,7 +1368,7 @@
     {
      "head": "嘉宾专场",
      "type": "list",
-     "count": "14 场",
+     "count": "15 场",
      "items": [
       {
        "title": "嘉宾杜老板：Happywan与Seendance实战大比拼",
@@ -1466,6 +1466,13 @@
        "title": "嘉宾杜金：1000条跑量素材背后的AI公式",
        "url": "https://pan.baidu.com/s/1G15KfCZGeii08qA3oTriDA?pwd=jjtq",
        "code": "jjtq",
+       "tag": "百度网盘",
+       "src": "百度网盘"
+      },
+      {
+       "title": "嘉宾杜金：1000条跑量素材背后的AI公式（课件）",
+       "url": "https://pan.baidu.com/s/1Fv05Ww_i6Nf08jWtGZTulA?pwd=a4x6",
+       "code": "a4x6",
        "tag": "百度网盘",
        "src": "百度网盘"
       }
